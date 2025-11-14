@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Skincare Velvet Luxe</title>
+  <script>
+    alert("Selamat Datang Di Toko Skincare Velvet Luxe");
+  </script>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0fff4;
+      color: #333;
+    }
+
+    /* Running Text */
+    .running-text {
+      background-color: #2e7d32;
+      color: white;
+      padding: 8px 0;
+      font-weight: bold;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    .running-text span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 15s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-100%, 0); }
+    }
+
+    /* Foto Atas */
+    .foto-atas {
+      text-align: center;
+      background: linear-gradient(to right, #a5d6a7, #e8f5e9);
+      padding: 30px 0;
+    }
+    .foto-atas img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #2e7d32;
+      object-fit: cover;
+    }
+    .foto-atas h1 {
+      margin-top: 15px;
+      color: #1b5e20;
+      font-size: 24px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #2e7d32;
+    }
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .navbar li { position: relative; }
+    .navbar a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover { background-color: #1b5e20; }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #c8e6c9;
+      min-width: 160px;
+      z-index: 1;
+    }
+    .dropdown-content a {
+      color: #1b5e20;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+    .dropdown-content a:hover { background-color: #a5d6a7; }
+    .navbar li:hover .dropdown-content { display: block; }
+
+    /* Info Beranda */
+    .info-beranda {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 30px 20px;
+    }
+    .info-card {
+      background-color: white;
+      border: 1px solid #c8e6c9;
+      border-radius: 10px;
+      width: 250px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+    .info-card:hover {
+      transform: scale(1.05);
+      background-color: #f1f8e9;
+    }
+    .info-card img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #a5d6a7;
+      margin-bottom: 10px;
+      transition: transform 0.3s ease;
+    }
+    .info-card img:hover { transform: scale(1.1); }
+    .info-card h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+    .deskripsi-card {
+      background-color: #e8f5e9;
+      border: 1px solid #a5d6a7;
+      border-radius: 8px;
+      padding: 15px;
+      margin-top: 10px;
+      text-align: left;
+      font-size: 13px;
+      color: #333;
+      transition: background-color 0.3s;
+    }
+    .deskripsi-card:hover { background-color: #c8e6c9; }
+
+    /* Video Section */
+    .video-section {
+      text-align: center;
+      padding: 30px 0;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #2e7d32;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Running Text -->
+  <div class="running-text">
+    <span>🌿Dapatkan kulit yang cerah dan bercahaya dengan rutin menggunakan skincare dari brand kami yang mengandung bahan-bahan alami pilihan🌿</span>
+  </div>
+
+  <!-- Foto Atas -->
+  <div class="foto-atas">
+    <img src="foto/frop.jpg" alt="Foto Toko">
+    <h1>Toko Skincare Velvet Luxe</h1>
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <ul>
+      <li><a href="toko makeup.html">Beranda</a></li>
+      <li>
+        <a href="produk.html">Produk ▼</a>
+        <div class="dropdown-content">
+          <a href="produk.html">Glad2glow</a>
+          <a href="skintific.html">Skintific</a>
+          <a href="wardah.html">Wardah</a>
+        </div>
+      </li>
+      <li>
+        <a href="tentang.html">Tentang ▼</a>
+        <div class="dropdown-content">
+          <a href="prof.html">Profil Toko</a>
+          <a href="vsms.html">Visi & Misi</a>
+        </div>
+      </li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+
+  <!-- Info Beranda -->
+  <section class="info-beranda">
+    <div class="info-card">
+      <img src="foto/log 1.jpeg" alt="Logo Glad2Glow">
+      <h3>Glad2Glow</h3>
+      <div class="deskripsi-card">
+        Skincare Glad2Glow untuk jerawat adalah rangkaian produk seperti pembersih, toner, serum, dan pelembap
+        yang mengandung bahan aktif seperti Centella Asiatica, Salicylic Acid, dan Niacinamide untuk menenangkan,
+        mengurangi peradangan jerawat, serta mengontrol minyak dan menghidrasi kulit.
+      </div>
+    </div>
+
+    <div class="info-card">
+      <img src="foto/log 2.jpeg" alt="Logo Skintific">
+      <h3>Skintific</h3>
+      <div class="deskripsi-card">
+        Produk Skintific diformulasikan untuk menenangkan kulit yang meradang, mengontrol minyak berlebih,
+        dan mengatasi jerawat serta bruntusan dengan kandungan seperti Salicylic Acid, Centella, dan Panthenol.
+      </div>
+    </div>
+
+    <div class="info-card">
+      <img src="foto/w 3.jpeg" alt="Logo Wardah">
+      <h3>Wardah</h3>
+      <div class="deskripsi-card">
+        Diformulasikan khusus untuk kulit berjerawat dengan kandungan salicylic acid, biosaccharide, dan ceramide,
+        serta teknologi 3 Powerful Actions yang efektif merawat kulit berjerawat dan berminyak secara optimal.
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <div class="video-section">
+    <video width="560" height="300" controls autoplay muted loop>
+      <source src="vt/vt.webm" type="video/webm">
+      Browser Anda tidak mendukung tag video.
+    </video>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Toko Skincare Velvet Luxe - Designed By Sarah Safitri</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Skincare Velvet Luxe</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0fff4;
+      color: #333;
+    }
+
+    /* Running Text */
+    .running-text {
+      background-color: #2e7d32;
+      color: white;
+      padding: 8px 0;
+      font-weight: bold;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    .running-text span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 15s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-100%, 0); }
+    }
+
+    /* Foto Atas */
+    .foto-atas {
+      text-align: center;
+      background: linear-gradient(to right, #a5d6a7, #e8f5e9);
+      padding: 30px 0;
+    }
+    .foto-atas img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #2e7d32;
+      object-fit: cover;
+    }
+    .foto-atas h1 {
+      margin-top: 15px;
+      color: #1b5e20;
+      font-size: 24px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #2e7d32;
+    }
+    .navbar ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+    .navbar li {
+      position: relative;
+    }
+    .navbar a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      background-color: #1b5e20;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #c8e6c9;
+      min-width: 160px;
+      z-index: 10;
+    }
+    .dropdown-content a {
+      color: #1b5e20;
+      padding: 12px 16px;
+      display: block;
+      text-decoration: none;
+    }
+    .dropdown-content a:hover {
+      background-color: #a5d6a7;
+    }
+    .navbar li:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Tentang */
+    .tentang {
+      padding: 40px 20px;
+      background-color: #e8f5e9;
+      text-align: center;
+    }
+    .tentang h2 {
+      color: #1b5e20;
+      margin-bottom: 20px;
+    }
+    .tentang p {
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .tentang-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .tentang-card {
+      background: white;
+      border: 1px solid #c8e6c9;
+      border-radius: 12px;
+      width: 280px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .tentang-card:hover {
+      transform: translateY(-5px);
+    }
+    .tentang-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #2e7d32;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .tentang-card h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+    .tentang-card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #2e7d32;
+      color: white;
+      margin-top: 20px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Running Text -->
+  <div class="running-text">
+    <span>🌿Dapatkan kulit yang cerah dan bercahaya dengan rutin menggunakan skincare dari brand kami yang mengandung bahan-bahan alami pilihan🌿</span>
+  </div>
+
+  <!-- Foto Atas -->
+  <div class="foto-atas">
+    <img src="frop.jpg" alt="Foto Toko">
+    <h1>Toko Skincare Velvet Luxe</h1>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="toko makeup.html">Beranda</a></li>
+
+      <li>
+        <a href="produk.html">Produk ▼</a>
+        <div class="dropdown-content">
+          <a href="produk.html">Glad2Glow</a>
+          <a href="skintific.html">Skintific</a>
+          <a href="wardah.html">Wardah</a>
+        </div>
+      </li>
+
+      <li>
+        <a href="tentang.html">Tentang ▼</a>
+        <div class="dropdown-content">
+          <a href="prof.html">Profil Toko</a>
+          <a href="vsms.html">Visi & Misi</a>
+        </div>
+      </li>
+
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Section Tentang -->
+  <section class="tentang">
+    <h2>Tentang Toko Kami</h2>
+    <p>
+      Toko Skincare Velvet Luxe menyediakan produk kecantikan dan skincare berkualitas 
+      untuk membantu Anda tampil percaya diri setiap hari. Kami selalu menjaga keaslian 
+      produk dan kepuasan pelanggan.
+    </p>
+
+    <div class="tentang-container">
+
+      <div class="tentang-card">
+        <img src="foto/sj.jpg" alt="Sejarah Toko">
+        <h3>Sejarah Toko</h3>
+        <p>
+          Berdiri sejak 2020, Velvet Luxe berkembang dari usaha kecil menjadi toko skincare 
+          terpercaya yang melayani pelanggan seluruh Indonesia.
+        </p>
+      </div>
+
+      <div class="tentang-card">
+        <img src="foto/rat.jpg" alt="Nilai Toko">
+        <h3>Nilai Kami</h3>
+        <p>
+          Kami menjunjung kejujuran, kualitas produk, dan pelayanan ramah demi kepuasan 
+          semua pelanggan kami.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Toko Skincare Velvet Luxe - Designed By Sarah Safitri</p>
+  </footer>
+
+</body>
+</html>

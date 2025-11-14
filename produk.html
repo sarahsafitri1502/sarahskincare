@@ -1,0 +1,367 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Skincare Velvet Luxe</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0fff4;
+      color: #333;
+    }
+
+    /* Running Text */
+    .running-text {
+      background-color: #2e7d32;
+      color: white;
+      padding: 8px 0;
+      font-weight: bold;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    .running-text span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 15s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-100%, 0); }
+    }
+
+    /* Foto Atas */
+    .foto-atas {
+      text-align: center;
+      background: linear-gradient(to right, #a5d6a7, #e8f5e9);
+      padding: 30px 0;
+    }
+    .foto-atas img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #2e7d32;
+      object-fit: cover;
+    }
+    .foto-atas h1 {
+      margin-top: 15px;
+      color: #1b5e20;
+      font-size: 24px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #2e7d32;
+    }
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .navbar li {
+      position: relative;
+    }
+    .navbar a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .navbar a:hover {
+      background-color: #1b5e20;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #c8e6c9;
+      min-width: 160px;
+      z-index: 1;
+    }
+    .dropdown-content a {
+      color: #1b5e20;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+    .dropdown-content a:hover {
+      background-color: #a5d6a7;
+    }
+    .navbar li:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Penjelasan */
+    .penjelasan {
+      background: linear-gradient(to right, #e8f5e9, #f9fff9);
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .penjelasan h2 {
+      color: #1b5e20;
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+    .penjelasan p {
+      max-width: 800px;
+      margin: 10px auto;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* Rangkaian */
+    .rangkaian {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .rangkaian-item {
+      background-color: white;
+      border: 1px solid #c8e6c9;
+      border-radius: 12px;
+      padding: 20px;
+      width: 220px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .rangkaian-item:hover {
+      transform: scale(1.05);
+    }
+    .rangkaian-item h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+      font-size: 17px;
+    }
+    .rangkaian-item p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Produk */
+    .produk {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #f1f8e9;
+    }
+    .produk h2 {
+      color: #2e7d32;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .produk-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .produk-card {
+      background: white;
+      border: 1px solid #c8e6c9;
+      border-radius: 10px;
+      width: 220px;
+      padding: 15px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .produk-card:hover {
+      transform: scale(1.05);
+    }
+    .produk-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .produk-card h3 {
+      margin: 10px 0 5px;
+      color: #1b5e20;
+      font-size: 15px;
+    }
+    .produk-card span {
+      display: block;
+      margin: 5px 0;
+      font-weight: bold;
+      color: #2e7d32;
+    }
+    .diskon {
+      color: red;
+      font-size: 14px;
+      text-decoration: line-through;
+    }
+    .rating {
+      color: gold;
+      font-size: 16px;
+    }
+
+    /* Umur */
+    .umur {
+      margin-top: 30px;
+      font-size: 17px;
+      color: #2e7d32;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #2e7d32;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Running Text -->
+  <div class="running-text">
+    <span>🌿Dapatkan kulit yang cerah dan bercahaya dengan rutin menggunakan skincare dari brand kami yang mengandung bahan-bahan alami pilihan🌿</span>
+  </div>
+
+  <!-- Foto Atas -->
+  <div class="foto-atas">
+    <img src="foto/frop.jpg" alt="Foto Kamu">
+    <h1>Toko Skincare Velvet Luxe</h1>
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <ul>
+      <li><a href="toko makeup.html">Beranda</a></li>
+      <li>
+        <a href="produk.html">Produk ▼</a>
+        <div class="dropdown-content">
+          <a href="produk.html">Glad2glow</a>
+          <a href="skintific.html">Skintific</a>
+          <a href="wardah.html">Wardah</a>
+        </div>
+      </li>
+      <li>
+        <a href="tentang.html">Tentang ▼</a>
+        <div class="dropdown-content">
+          <a href="prof.html">Profil Toko</a>
+          <a href="vsms.html">Visi & Misi</a>
+        </div>
+      </li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+
+  <!-- Penjelasan -->
+  <section class="penjelasan">
+    <h2>Tentang Glad2Glow (G2G) Skincare</h2>
+    <p><b>Glad2Glow</b> adalah rangkaian skincare dengan kandungan utama
+      <b>Centella Asiatica, Mugwort, dan Salicylic Acid</b> yang diformulasikan
+      untuk menenangkan kulit, meredakan jerawat, dan menjaga kelembapan alami wajah.</p>
+
+    <h2>Rangkaian Produk Glad2Glow</h2>
+
+    <div class="rangkaian">
+      <div class="rangkaian-item">
+        <h3>1. Glad2glow Mugwort Salicylic Sensitive Care Micellar Water</h3>
+        <p>Mengangkat make-up dan minyak berlebih, menyejukkan kulit, serta aman untuk kulit sensitif & berjerawat.</p>
+      </div>
+
+      <div class="rangkaian-item">
+        <h3>2. Centella Ceramide Soothing Toner</h3>
+        <p>Toner ringan untuk meredakan kemerahan dan jerawat, mudah menyerap, membuat kulit lebih tenang.</p>
+      </div>
+
+      <div class="rangkaian-item">
+        <h3>3. Centella Allantoin Soothing Gel Moisturizer</h3>
+        <p>Melembapkan kulit, mengontrol minyak, dan cocok untuk kulit oily & acne-prone.</p>
+      </div>
+
+      <div class="rangkaian-item">
+        <h3>4. Mugwort Acne Gel Mask 50g</h3>
+        <p>Masker gel yang menenangkan kulit dan membantu meredakan jerawat.</p>
+      </div>
+
+      <div class="rangkaian-item">
+        <h3>5. Centella Salicylic Acid Acne Facial Cleanser</h3>
+        <p>Pembersih wajah dengan Centella & Salicylic Acid untuk kulit berjerawat.</p>
+      </div>
+
+      <div class="rangkaian-item">
+        <h3>6. Centella Salicylic Acid Acne Serum</h3>
+        <p>Serum acne yang membantu mengatasi jerawat dan menenangkan kulit.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Produk -->
+  <section class="produk" id="produk">
+    <h2>Produk Kami</h2>
+
+    <div class="produk-container">
+
+      <div class="produk-card">
+        <img src="foto/mic.jpg" alt="Micellar Water">
+        <h3>Glad2glow Micellar Water</h3>
+        <span class="diskon">Rp 45.000</span>
+        <span>Rp 32.000</span>
+        <div class="rating">★★★★★</div>
+      </div>
+
+      <div class="produk-card">
+        <img src="foto/ton.jpg" alt="Toner">
+        <h3>Centella Ceramide Soothing Toner</h3>
+        <span class="diskon">Rp 50.000</span>
+        <span>Rp 42.000</span>
+        <div class="rating">★★★★☆</div>
+      </div>
+
+      <div class="produk-card">
+        <img src="foto/most.jpeg" alt="Moisturizer">
+        <h3>Centella Allantoin Gel Moisturizer</h3>
+        <span class="diskon">Rp 69.000</span>
+        <span>Rp 59.500</span>
+        <div class="rating">★★★★☆</div>
+      </div>
+
+      <div class="produk-card">
+        <img src="foto/gel.jpg" alt="Masker Gel">
+        <h3>Mugwort Acne Gel Mask 50g</h3>
+        <span class="diskon">Rp 48.000</span>
+        <span>Rp 37.535</span>
+        <div class="rating">★★★★☆</div>
+      </div>
+
+      <div class="produk-card">
+        <img src="foto/face.jpg" alt="Cleanser">
+        <h3>Centella Salicylic Acid Facial Cleanser</h3>
+        <span class="diskon">Rp 39.000</span>
+        <span>Rp 29.500</span>
+        <div class="rating">★★★★☆</div>
+      </div>
+
+      <div class="produk-card">
+        <img src="foto/ser.jpg" alt="Serum">
+        <h3>Centella Salicylic Acid Acne Serum</h3>
+        <span class="diskon">Rp 41.000</span>
+        <span>Rp 35.535</span>
+        <div class="rating">★★★★☆</div>
+      </div>
+
+    </div>
+
+    <p class="umur">✨ Aman digunakan mulai usia <b>13 tahun ke atas</b>. Cocok untuk remaja, pelajar, dan dewasa muda. 🌿</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Toko Skincare Velvet Luxe - Designed By Sarah Safitri</p>
+  </footer>
+
+</body>
+</html>
